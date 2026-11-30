@@ -1,0 +1,5 @@
+{
+  "proxy": {
+    "https://api.velixo-partner.local": "http://localhost:8787"
+  }
+}

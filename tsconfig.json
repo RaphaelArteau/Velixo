@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "noUncheckedIndexedAccess": true,
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "backend/**/*.ts",
+    "src/app/cards/**/*.{ts,tsx}",
+    "tests/**/*.ts"
+  ],
+  "exclude": [
+    "src/app/cards/node_modules",
+    "src/app/dist"
+  ]
+}

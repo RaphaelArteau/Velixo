@@ -1,0 +1,13 @@
+{
+  "uid": "partner_deal_card",
+  "type": "card",
+  "config": {
+    "name": "Transaction partenaire",
+    "description": "Créer une transaction partenaire au prorata à partir de la transaction courante.",
+    "entrypoint": "/app/cards/PartnerDealCard.tsx",
+    "location": "crm.record.sidebar",
+    "objectTypes": [
+      "deals"
+    ]
+  }
+}
